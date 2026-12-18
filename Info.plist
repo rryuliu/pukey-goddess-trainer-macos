@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Goddess Trainer</string>
+<key>CFBundleDisplayName</key><string>Goddess Trainer</string>
+<key>CFBundleIdentifier</key><string>io.github.rryuliu.GoddessTrainer</string>
+<key>CFBundleExecutable</key><string>GoddessTrainer</string>
+<key>CFBundleIconFile</key><string>Glass.icns</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+</dict></plist>
